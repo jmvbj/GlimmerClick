@@ -1,0 +1,23 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 本地依赖与构建工具
+libs/
+build_tools/
+build/
+dist/
+*.spec
+.venv/
+venv/
+
+# 个人运行数据与截图（防止泄露隐私）
+data/
+config.json
+template.png
+error.log
+*.log
+
+# 本机编译产物（包含本机 pythonw 路径，可通过 build_exe.ps1 一键生成）
+*.exe

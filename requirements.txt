@@ -1,0 +1,6 @@
+PySide6>=6.8.0
+PySide6-Fluent-Widgets>=1.7.0
+mss>=10.0.0
+opencv-python>=4.10.0
+numpy>=2.0.0
+Pillow>=10.0.0
